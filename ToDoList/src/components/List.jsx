@@ -17,9 +17,9 @@ const lists = [
 ];
 function List() {
   return (
-    <div className="grid grid-cols-2 p-4 gap-6">
+    <div className="grid grid-cols-2 py-4 gap-6">
       {lists.map((list) => (
-        <div className="border grid place-items-center gap-1.5 border-gray-300 p-4">
+        <div key={list.id} className="border rounded-lg grid place-items-center gap-1.5 border-gray-300 p-4">
         <div className={`${list.color} p-1.5 rounded-2xl`}>{list.icon}</div>
           <h2 className="text-gray-500 text-md">{list.title}</h2>
           <p className="text-xl font-semibold">{list.count}</p>

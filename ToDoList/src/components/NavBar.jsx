@@ -1,15 +1,16 @@
-import { Moon, Sun } from "lucide-react"
+
+import SwitchTheme from "./SwitchTheme"
 
 
 function NavBar() {
   return (
-    <div className="flex justify-between p-4">
+    <div className="flex justify-between pb-4">
         <div className="">
             <h2>My Tasks</h2>
             <p>active tasks</p>
         </div>
 
-        <button className='border w-10 h-10 grid place-items-center rounded-3xl'><Moon /></button>
+       <SwitchTheme/>
         {/* <button><Sun /></button> */}
     </div>
   )
